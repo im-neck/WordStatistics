@@ -1,0 +1,16 @@
+[project]
+name = "wordform-report-service"
+version = "0.1.0"
+description = "FastAPI service for exporting wordform frequency reports to XLSX."
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.135.1",
+    "pymorphy3>=2.0.6",
+    "python-multipart>=0.0.22",
+    "uvicorn>=0.42.0",
+    "xlsxwriter>=3.2.9",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"

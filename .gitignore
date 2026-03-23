@@ -1,0 +1,7 @@
+.idea/
+.pytest_cache/
+.venv/
+__pycache__/
+*.pyc
+.tmp/
+report.xlsx
